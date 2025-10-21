@@ -1,0 +1,68 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy tính casio</title>
+    <link rel="stylesheet" href="casio.css">
+</head>
+
+<body>
+    <div id="Calculator">
+        <input id="display" readonly value="0">
+        <div id="btn-btn">
+            <button onclick="SHIFT()" class="shift"><span class="textsmall">abs</span>SHIFT</button>
+            <button onclick="MODE()" class="mode"><span class="textsmall">Set</span>MODE</button>
+            <button onclick="DRG()" class="button1"><span class="textsmall">DRG</span>DRG</button>
+            <button onclick="Arrowkeys()" class="cursor">◀ </button>
+            <button onclick="Arrowkeys()" class="cursor1"> ▲ </button>
+            <button onclick="Arrowkeys()" class="cursor"> ▶</button>
+            <button onclick="MR()" class="button1"><span class="textsmall">RCL</span>MR</button>
+            <button onclick="MS()" class="button1"><span class="textsmall">STO</span>MS</button>
+            <button onclick="M()" class="button1"><span class="textsmall">M+</span>M+</button>
+            <button onclick="Arrowkeys()" class="cursor1"> ▼ </button>
+
+            <button onclick="hyp()" class="button1"><span class="textsmall">FRAC</span>HYP</button>
+            <button onclick="sin()" class="button1"><span class="textsmall">sin⁻¹</span> sin</button>
+            <button onclick="cos()" class="button1"><span class="textsmall">cos⁻¹</span> cos</button>
+            <button onclick="tan()" class="button1"><span class="textsmall">tan⁻¹</span> tan</button>
+            <button onclick="ln()" class="button1"> ln </button>
+            <button onclick="log10()" class="button1"><span class="textsmall">logn</span> log<sub>10</sub></button>
+
+            <button onclick="appendToDisplay('(')" class="button1"><span class="textsmall">abs</span> (</button>
+            <button onclick="appendToDisplay(')')" class="button1"><span class="textsmall">%</span>)</button>
+            <button onclick="inverse()" class="button1"><span class="textsmall">n!</span>x<sup>-1</sup></button>
+            <button onclick="sprt()" class="button1"><span class="textsmall">³√x</span> <sup>2</sup>&radic;x</button>
+            <button onclick="square()" class="button1"><span class="textsmall">x³</span>x<sup>2</sup></button>
+            <button onclick="power()" class="button1"><span class="textsmall">√</span> y<sup>x</sup></button>
+        </div>
+        <div id="btn">
+            <button onclick="appendToDisplay('7')">7</button>
+            <button onclick="appendToDisplay('8')">8</button>
+            <button onclick="appendToDisplay('9')">9</button>
+
+            <button onclick="deleteDisplay()" class="operator"> <span class="textsmall">ok</span>DEL</button>
+            <button onclick="clearDisplay()" class="operator"><span class="textsmall">history</span> AC</button>
+
+            <button onclick="appendToDisplay('4')">4</button>
+            <button onclick="appendToDisplay('5')">5</button>
+            <button onclick="appendToDisplay('6')">6</button>
+            <button onclick="appendToDisplay('*')" class="operator1">x</button>
+            <button onclick="appendToDisplay('/')" class="operator1"><span class="textsmall">arg</span>÷</button>
+
+            <button onclick="appendToDisplay('1')"><span class="textsmall">nPr</span>1</button>
+            <button onclick="appendToDisplay('2')"><span class="textsmall">nCr</span>2</button>
+            <button onclick="appendToDisplay('3')"><span class="textsmall">convert</span>3</button>
+            <button onclick="appendToDisplay('+')" class="operator1"><span class="textsmall">π</span>+</button>
+            <button onclick="calculate()" class="operator2"><span class="textsmall">ans</span>=</button>
+            <button onclick="appendToDisplay('0')"><span class="textsmall">const</span>0</button>
+            <button onclick="appendToDisplay('.')"><span class="textsmall">rnd</span>.</button>
+            <button onclick="appendToDisplay('+-')">&plusmn;</button>
+            <button onclick="appendToDisplay('-')" class="operator1"><span class="textsmall">e</span>-</button>
+
+            <script src="casio.js"></script>
+        </div>
+    </div>
+</body>
+
+</html>
