@@ -4,17 +4,19 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background: rgb(90, 74, 77);
+    background: rgb(79, 75, 80);
 }
 
 #display {
     width: 90%;
+    height: 100px;
     padding: 10px;
     font-size: 2rem;
     border-radius: 20px;
     text-align: right;
     background-color: rgb(53, 53, 53);
     color: aliceblue;
+    caret-color: aliceblue;
 }
 
 button {
@@ -124,9 +126,9 @@ div#btn-btn {
 }
 
 button:hover {
-    background-color: rgb(111, 107, 107);
+    background-color: rgb(90, 87, 87);
 }
 
 button:active {
-    background-color: rgb(111, 107, 107);
+    background-color: rgb(90, 87, 87);
 }

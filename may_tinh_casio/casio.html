@@ -9,18 +9,18 @@
 
 <body>
     <div id="Calculator">
-        <input id="display" readonly value="0">
+        <input id="display" value="0">
         <div id="btn-btn">
             <button onclick="SHIFT()" class="shift"><span class="textsmall">abs</span>SHIFT</button>
             <button onclick="MODE()" class="mode"><span class="textsmall">Set</span>MODE</button>
             <button onclick="DRG()" class="button1"><span class="textsmall">DRG</span>DRG</button>
-            <button onclick="Arrowkeys()" class="cursor">◀ </button>
-            <button onclick="Arrowkeys()" class="cursor1"> ▲ </button>
-            <button onclick="Arrowkeys()" class="cursor"> ▶</button>
+            <button onclick="Arrowkeys('left')" class="cursor">◀ </button>
+            <button onclick="Arrowkeys('up')" class="cursor1"> ▲ </button>
+            <button onclick="Arrowkeys('right')" class="cursor"> ▶</button>
             <button onclick="MR()" class="button1"><span class="textsmall">RCL</span>MR</button>
             <button onclick="MS()" class="button1"><span class="textsmall">STO</span>MS</button>
             <button onclick="M()" class="button1"><span class="textsmall">M+</span>M+</button>
-            <button onclick="Arrowkeys()" class="cursor1"> ▼ </button>
+            <button onclick="Arrowkeys('down')" class="cursor1"> ▼ </button>
 
             <button onclick="hyp()" class="button1"><span class="textsmall">FRAC</span>HYP</button>
             <button onclick="sin()" class="button1"><span class="textsmall">sin⁻¹</span> sin</button>
